@@ -21,3 +21,4 @@
 
 - .gitignore
 - README.md
+- main.ts file is our bootstrapper the thing that bootstraps the application and points out our entry point
